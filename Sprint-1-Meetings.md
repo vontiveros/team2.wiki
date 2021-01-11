@@ -17,4 +17,12 @@ Charlie:
 
 Hugo: 
 
-- Blocker:  decision on whether we want to use Google translate bar. - Java script and data viz for team
+- Blocker:  decision on whether we want to use Google translate bar. - Java script and data viz for team.
+
+As a team we would prefer to present on Wednesday. 
+
+- For Data Visualization
+
+- Show data that gets blocked by categories. Pie chart could be useful.  
+- Histogram that shows there were number of instances. Frequency histogram. 
+- Terms that are blocked 

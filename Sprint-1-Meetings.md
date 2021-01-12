@@ -26,3 +26,13 @@ As a team we would prefer to present on Wednesday.
 - Show data that gets blocked by categories. Pie chart could be useful.  
 - Histogram that shows there were number of instances. Frequency histogram. 
 - Terms that are blocked 
+
+1/12/2021
+
+Hugo:  Shared with the group the three. (timeline) graphics. 
+
+Victoria: uploaded the text and images and did not have time for formatting to match new images, so we'll be going back and working on that.  Blockers: none 
+
+Charlie:  since yesterday mostly coding and formatting tweaks.  blocker would be, need a new task to work on, for sprint 2. 
+
+Ciel:  made website autoadjustable for mobile devices and fixed other issues, translated some more text and just need to do about us for sprint 2. I'll be working on s2.  Blockers: even thought website is auto adjustable, how to shrink the size of the images. 

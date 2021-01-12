@@ -2,7 +2,7 @@ Welcome to the team2 wiki!
 > 
 
 1/11/2021
-
+Story points achieved:  30
 Victoria: 
 - Working on content. 
 -Blockers: Redo some content to ensure it's politically sensitive. 
@@ -28,6 +28,8 @@ As a team we would prefer to present on Wednesday.
 - Terms that are blocked 
 
 1/12/2021
+
+Story points achieved: 30
 
 Hugo:  Shared with the group the three. (timeline) graphics. 
 
